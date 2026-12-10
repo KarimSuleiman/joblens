@@ -1,0 +1,26 @@
+Werkstudent (m/w/d) AI Engineering
+
+Nordlicht Analytics GmbH | Hamburg | hybrid
+
+Über uns
+Wir sind ein Softwareunternehmen mit 45 Mitarbeitenden und entwickeln Werkzeuge, mit denen Logistikfirmen ihre Dokumente automatisch auswerten können. Unser AI-Team besteht aus sechs Personen und sucht ab sofort Verstärkung.
+
+Deine Aufgaben
+- Du entwickelst Prototypen mit großen Sprachmodellen und bringst sie gemeinsam mit uns in den produktiven Einsatz.
+- Du baust Schnittstellen in Python und schreibst automatisierte Tests.
+- Du hilfst uns dabei, die Qualität unserer Modelle zu messen und zu verbessern.
+
+Dein Profil
+- Du studierst Informatik, Data Science oder ein vergleichbares Fach und bist noch mindestens zwei Semester eingeschrieben.
+- Du hast gute Kenntnisse in Python und arbeitest sicher mit Git.
+- Erste Erfahrungen mit REST-APIs setzen wir voraus.
+- Kenntnisse in Docker oder einer Cloud-Plattform wie AWS sind von Vorteil, aber kein Muss.
+- Du sprichst fließend Deutsch und kannst dich gut auf Englisch verständigen.
+
+Wir bieten
+- 16 bis 20 Stunden pro Woche, in den Semesterferien gerne mehr
+- Flexible Arbeitszeiten und bis zu drei Tage Homeoffice pro Woche
+- Eine attraktive Vergütung und ein Deutschlandticket
+- Die Möglichkeit, deine Abschlussarbeit bei uns zu schreiben
+
+Klingt gut? Dann schick uns deinen Lebenslauf und deine aktuelle Immatrikulationsbescheinigung über unser Bewerbungsportal.
