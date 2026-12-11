@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from anthropic import Anthropic
+from anthropic import Anthropic, transform_schema
 from dotenv import load_dotenv
 
 from joblens.models import JobPosting
@@ -14,25 +14,27 @@ def extract_job(ad_text: str) -> JobPosting:
 
 Rules:
 -if the ad doesnt mention anyrhing about the company, location, german level or salary, return null for those fields
--if the german language is not in the criteria i made it will fill there 
+- Set german_level only if the ad names an exact level, such as B2 or C1. If the ad only describes it, such as "fließend" or "sehr gute Deutschkenntnisse", use null. Do not convert the words into a level.
 -the german_text and salary_text should return exactly as in the ad the ai dont change anything in it 
 - Put a skill in nice_to_have_skills if the ad uses words like "von Vorteil", "wünschenswert", "idealerweise", "kein Muss", "nice to have" or "a plus". Put all other skills the ad asks for in required_skills. If a skill is given as an example, keep the full meaning: write "Cloud-Plattform wie AWS", not just "AWS".
 Job ad:
 {ad_text}"""
 
-    response = client.messages.parse(
+    response = client.messages.create(
         model="claude-haiku-5-5",
-        max_tokens=1000,
+        max_tokens=4000,
         messages=[{"role": "user", "content": prompt}],
-        output_format=JobPosting,
+        output_config={
+            "format": {"type": "json_schema", "schema": transform_schema(JobPosting)}
+        },
     )
     if response.stop_reason != "end_turn":
         raise RuntimeError(f"Claude stopped early: {response.stop_reason}")
 
-    job = response.parsed_output
-    if job is None:
-        raise RuntimeError("Claude returned no job data")
-    return job
+    for block in response.content:
+        if block.type == "text":
+            return JobPosting.model_validate_json(block.text)
+    raise RuntimeError("Claude returned no job data")
 
 
 if __name__ == "__main__":
