@@ -14,10 +14,9 @@ def extract_job(ad_text: str) -> JobPosting:
 
 Rules:
 -if the ad doesnt mention anyrhing about the company, location, german level or salary, return null for those fields
-- Set german_level only if the ad names an exact level, such as B2 or C1. If the ad only describes it, such as "fließend" or "sehr gute Deutschkenntnisse", use null. Do not convert the words into a level.
+-if the german language is not in the criteria i made it will fill there 
 -the german_text and salary_text should return exactly as in the ad the ai dont change anything in it 
--skills are required to have that are in the required section and the nice to have skills are the ones that are in the nice to have section of the ad
-
+- Put a skill in nice_to_have_skills if the ad uses words like "von Vorteil", "wünschenswert", "idealerweise", "kein Muss", "nice to have" or "a plus". Put all other skills the ad asks for in required_skills. If a skill is given as an example, keep the full meaning: write "Cloud-Plattform wie AWS", not just "AWS".
 Job ad:
 {ad_text}"""
 
