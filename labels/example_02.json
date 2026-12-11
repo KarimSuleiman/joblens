@@ -1,0 +1,10 @@
+{
+  "title": "Working Student Machine Learning (f/m/d)",
+  "company": "Feldblick Robotics GmbH",
+  "location": "Leipzig",
+  "required_skills": ["Python", "PyTorch or TensorFlow", "Linux command line"],
+  "nice_to_have_skills": ["Docker", "MLflow"],
+  "german_level": "B1",
+  "german_text":"German at B1 level, as you will sometimes talk to farmers on site" ,
+  "salary_text": "€16.50 per hour"
+}

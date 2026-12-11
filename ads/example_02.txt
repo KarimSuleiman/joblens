@@ -1,0 +1,27 @@
+Working Student Machine Learning (f/m/d)
+
+Company: Feldblick Robotics GmbH
+Location: Leipzig (on-site, one remote day per week)
+
+Who we are
+Feldblick Robotics builds camera systems that help farmers spot plant diseases early. We are a team of 28 people, and our working language is English.
+
+What you will do
+- Prepare image datasets and keep our labelling guidelines up to date
+- Train and compare small vision models together with our ML engineers
+- Write clear documentation for your experiments
+
+What you bring
+- You are enrolled in a Bachelor's or Master's programme in computer science, mathematics or a related field
+- Solid Python skills and hands-on experience with PyTorch or TensorFlow
+- You know your way around the Linux command line
+- German at B1 level, as you will sometimes talk to farmers on site
+- Ideally, you have already worked with Docker
+- Experience with MLflow is a plus
+
+What we offer
+- €16.50 per hour
+- 15 to 20 hours per week, flexible around your exams
+- A free choice of laptop
+
+Please apply with your CV and a current transcript of records.

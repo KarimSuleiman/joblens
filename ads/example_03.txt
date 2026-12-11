@@ -1,0 +1,22 @@
+Praktikum / Internship: LLM & Automation (all genders)
+Standort: München oder remote innerhalb Deutschlands
+
+Für einen unserer Kunden, ein wachsendes Unternehmen aus der Versicherungsbranche, suchen wir dich für 6 Monate.
+
+Your mission
+Du unterstützt das Innovation-Team dabei, interne Prozesse mit Generative AI zu automatisieren. You will build small tools, test prompts and present your results to the department.
+
+Das solltest du mitbringen
+- Laufendes Studium mit technischem Schwerpunkt, gerne Wirtschaftsinformatik
+- You can write clean Python code and are not afraid of SQL
+- Englisch mindestens C1, da das Team international arbeitet
+- Verhandlungssichere Deutschkenntnisse
+- Idealerweise hast du schon einmal mit LangChain oder LlamaIndex gearbeitet
+- Power BI wäre wünschenswert
+
+Good to know
+- Start: ab März, nach Absprache
+- Vergütung: 2.450 bis 2.650 EUR brutto im Monat, je nach Studienfortschritt
+- 30 Urlaubstage auf das Jahr gerechnet
+
+Interested? Dann melde dich mit Lebenslauf und möglichem Startdatum bei uns.

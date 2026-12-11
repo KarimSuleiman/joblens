@@ -17,6 +17,10 @@ Rules:
 - Set german_level only if the ad names an exact level, such as B2 or C1. If the ad only describes it, such as "fließend" or "sehr gute Deutschkenntnisse", use null. Do not convert the words into a level.
 -the german_text and salary_text should return exactly as in the ad the ai dont change anything in it 
 - Put a skill in nice_to_have_skills if the ad uses words like "von Vorteil", "wünschenswert", "idealerweise", "kein Muss", "nice to have" or "a plus". Put all other skills the ad asks for in required_skills. If a skill is given as an example, keep the full meaning: write "Cloud-Plattform wie AWS", not just "AWS".
+- Write each skill as a short name without words that describe the level: write "Python", not "Gute Kenntnisse in Python", and "REST APIs", not "Erste Erfahrungen mit REST-APIs". Do not put languages such as German or English in the skill lists.
+- For location, return only the city, without the street or any remote or on-site details.
+- Keep skills in the same language as the ad. Do not translate them.
+
 Job ad:
 {ad_text}"""
 
@@ -38,6 +42,6 @@ Job ad:
 
 
 if __name__ == "__main__":
-    ad_text = Path("ads/example_01.txt").read_text(encoding="utf-8")
+    ad_text = Path("ads/example_02.txt").read_text(encoding="utf-8")
     job = extract_job(ad_text)
     print(job.model_dump_json(indent=2))
