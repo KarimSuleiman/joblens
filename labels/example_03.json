@@ -1,10 +1,10 @@
 {
-  "title": "",
-  "company": "",
-  "location": "",
-  "required_skills": [],
-  "nice_to_have_skills": [],
+  "title": "Praktikum / Internship: LLM & Automation (all genders)",
+  "company": null,
+  "location": "München",
+  "required_skills": ["Python", "SQL"],
+  "nice_to_have_skills": ["LangChain oder LlamaIndex", "Power BI"],
   "german_level": null,
-  "german_text": null,
-  "salary_text": null
+  "german_text": "Verhandlungssichere Deutschkenntnisse",
+  "salary_text": "2.450 bis 2.650 EUR brutto im Monat, je nach Studienfortschritt"
 }

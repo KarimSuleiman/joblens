@@ -20,6 +20,9 @@ Rules:
 - Write each skill as a short name without words that describe the level: write "Python", not "Gute Kenntnisse in Python", and "REST APIs", not "Erste Erfahrungen mit REST-APIs". Do not put languages such as German or English in the skill lists.
 - For location, return only the city, without the street or any remote or on-site details.
 - Keep skills in the same language as the ad. Do not translate them.
+- If the ad accepts one of several skills, such as "PyTorch or TensorFlow", keep them together as one item. Do not split them.
+- Copy the title exactly as written in the ad. Do not shorten it.
+- Set company only if the ad gives the company's actual name. If it only describes the company, use null.
 
 Job ad:
 {ad_text}"""
@@ -42,6 +45,7 @@ Job ad:
 
 
 if __name__ == "__main__":
-    ad_text = Path("ads/example_02.txt").read_text(encoding="utf-8")
-    job = extract_job(ad_text)
-    print(job.model_dump_json(indent=2))
+    for path in sorted(Path("ads").glob("*.txt")):
+        print(f"\n=== {path.name} ===")
+        job = extract_job(path.read_text(encoding="utf-8"))
+        print(job.model_dump_json(indent=2))
